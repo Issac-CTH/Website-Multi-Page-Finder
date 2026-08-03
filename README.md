@@ -7,7 +7,7 @@
 <a name="english"></a>
 ## 🇬🇧 English Documentation
 
-> **TL;DR**: Can't find specific information in a large documentation site? This tool automatically scans all subpages in a directory, extracts matching **paragraphs with previews**, and lets you **click to jump directly** to the highlighted text on the target page.
+> **Summary**: Can't find specific information in a large documentation site? This tool automatically scans all subpages in a directory, extracts matching **paragraphs with previews**, and lets you **click to jump directly** to the highlighted text on the target page.
 
 ---
 
